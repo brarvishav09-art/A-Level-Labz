@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img" aria-labelledby="title description">
+  <title id="title">The A-Level Labz study loop</title>
+  <desc id="description">Diagnose weak topics, visualise them, use the Focus Timer, practise and mark, then rank up.</desc>
+  <style>
+    .labels { font: 650 15px system-ui, "Segoe UI", sans-serif; fill: #E6EDF3; text-anchor: middle }
+    .signal { animation: pass-signal 8s linear infinite }
+    .node-light { animation: light-node 8s ease-out var(--arrival) infinite }
+    @keyframes pass-signal {
+      0% { transform: translateX(0); opacity: .8 }
+      4% { opacity: 1 }
+      70% { transform: translateX(696px); opacity: 1 }
+      75%, 100% { transform: translateX(696px); opacity: 0 }
+    }
+    @keyframes light-node {
+      0% { opacity: .9 }
+      6% { opacity: .55 }
+      14%, 100% { opacity: .14 }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal { display: none }
+      .node-light { animation: none; opacity: .45 }
+    }
+  </style>
+  <defs>
+    <radialGradient id="signal-halo">
+      <stop stop-color="#CFFAFE" stop-opacity=".8"/>
+      <stop offset=".36" stop-color="#67E8F9" stop-opacity=".56"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="signal-tail" x2="100%" y2="0%">
+      <stop stop-color="#06B6D4" stop-opacity="0"/>
+      <stop offset="1" stop-color="#A5F3FC" stop-opacity=".8"/>
+    </linearGradient>
+    <clipPath id="track-clip"><rect x="102" y="32" width="696" height="42" rx="10"/></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="128" rx="22" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <rect x="15.5" y="15.5" width="869" height="99" rx="13" fill="#161B22" stroke="#30363D"/>
+  <path d="M102 53h696" stroke="#465463" stroke-width="2" fill="none"/>
+  <path d="M102 53h696" stroke="#62707E" stroke-dasharray="1 7" stroke-linecap="round" fill="none"/>
+  <g fill="none" stroke="#778797" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m185 49 4 4-4 4m174-8 4 4-4 4m174-8 4 4-4 4m174-8 4 4-4 4"/>
+  </g>
+
+  <g clip-path="url(#track-clip)">
+    <g class="signal">
+      <path d="M78 53h24" stroke="url(#signal-tail)" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="102" cy="53" r="13" fill="url(#signal-halo)"/>
+      <circle cx="102" cy="53" r="3.4" fill="#CFFAFE"/>
+    </g>
+  </g>
+
+  <g fill="#0D1117" stroke="#465463">
+    <circle cx="102" cy="53" r="22"/>
+    <circle cx="276" cy="53" r="22"/>
+    <circle cx="450" cy="53" r="22"/>
+    <circle cx="624" cy="53" r="22"/>
+    <circle cx="798" cy="53" r="22"/>
+  </g>
+  <g stroke-width="1.5">
+    <circle class="node-light" cx="102" cy="53" r="21.5" fill="#271923" stroke="#F43F5E" opacity=".14" style="--arrival: 0s"/>
+    <circle class="node-light" cx="276" cy="53" r="21.5" fill="#102932" stroke="#06B6D4" opacity=".14" style="--arrival: 1.4s"/>
+    <circle class="node-light" cx="450" cy="53" r="21.5" fill="#102B24" stroke="#10B981" opacity=".14" style="--arrival: 2.8s"/>
+    <circle class="node-light" cx="624" cy="53" r="21.5" fill="#2D2416" stroke="#F59E0B" opacity=".14" style="--arrival: 4.2s"/>
+    <circle class="node-light" cx="798" cy="53" r="21.5" fill="#102932" stroke="#06B6D4" opacity=".14" style="--arrival: 5.6s"/>
+  </g>
+  <g fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#FB7185">
+      <circle cx="102" cy="53" r="7"/>
+      <circle cx="102" cy="53" r="2.4"/>
+      <path d="M102 42v3m0 16v3M91 53h3m16 0h3"/>
+    </g>
+    <g stroke="#67E8F9">
+      <path d="M264 53s4.8-7 12-7 12 7 12 7-4.8 7-12 7-12-7-12-7z"/>
+      <circle cx="276" cy="53" r="3"/>
+    </g>
+    <g stroke="#6EE7B7">
+      <path d="M447 42h6m-3 0v3m6 2 2-2m-8 5v4l3 2"/>
+      <circle cx="450" cy="54" r="8"/>
+    </g>
+    <g stroke="#FBBF24">
+      <path d="M622.5 58.5h-6V44h15v5m-12-1h8m-8 4h5m-1 7 3 3 7-8"/>
+    </g>
+    <path d="m798 42 3.4 6.9 7.6 1.1-5.5 5.4 1.3 7.6-6.8-3.6-6.8 3.6 1.3-7.6-5.5-5.4 7.6-1.1z" stroke="#A5F3FC"/>
+  </g>
+  <g class="labels">
+    <text x="102" y="99">Diagnose</text>
+    <text x="276" y="99">Visualise</text>
+    <text x="450" y="99">Focus Timer</text>
+    <text x="624" y="99">Practice &amp; Mark</text>
+    <text x="798" y="99">Rank Up</text>
+  </g>
+</svg>
