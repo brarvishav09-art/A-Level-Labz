@@ -12,6 +12,9 @@
   <img alt="License: All Rights Reserved" src="https://img.shields.io/badge/License-All%20Rights%20Reserved-52525B?style=flat-square" />
 </p>
 
+## Download Free for Windows
+https://github.com/brarvishav09-art/A-Level-Labz/releases/latest/download/A-Level-Labz-Setup-1.0.0.exe
+
 > **A-Level Labz** is a calm, offline desktop revision studio for A-Level **Mathematics**, **Physics**, and **Computer Science** on Windows — combining parametric exam practice, 42 interactive visualisations, spaced-repetition flashcards, visual math notes, adaptive grade tracking, and a rewarding 2D Hero Armory.
 
 ---
@@ -36,6 +39,8 @@ Use the Grade Predictor to pick a weak topic, explore it in an interactive visua
 - **Tools during a session.** Open the Scientific Calculator, Desmos-style 2D Graphing Calculator, or Diagram Scratchpad while the timer runs. Customise the Arena layout and tool placement in Settings, or switch to Mini Mode to keep the timer in view.
 - **Focus XP and Hero Armory perks.** On blocks of at least 30 minutes, the live **Rank Chest Core** multiplier scales from `1.05×` at Axiom to `1.65×` at Grand Polymath. Equipped Hero Armory gear can add study perks, and earned XP advances your ranks and skills.
 
+## No-Malware verify with proof
+<img width="1896" height="951" alt="image" src="https://github.com/user-attachments/assets/427bd218-e433-477b-b8a1-85e7cf300621" />
 
 ## Grade Predictor and Exam logger
 <img width="1444" height="765" alt="image" src="https://github.com/user-attachments/assets/9e27058c-836c-4c8b-9da2-f9a110600a6a" />
@@ -87,7 +92,6 @@ Use the Grade Predictor to pick a weak topic, explore it in an interactive visua
 - 5 curated themes (`Matte Light`, `Warm Paper`, `Matcha`, `Matte Dark`, `OLED Black`) with live workspace layout customizers and accessibility modes.
 
 ---
-
 ## Download & Installation (Windows)
 
 1. Open the **[Releases](../../releases)** page and download **`A-Level-Labz-Setup-1.0.0.exe`**.
