@@ -1,7 +1,7 @@
 # A-Level Labz
 
 <p align="center">
-  <img src="docs/animations/hero-banner.svg" width="900" alt="A-Level Labz, an offline Windows study studio for Mathematics, Physics, and Computer Science" />
+  <img src="hero-banner.svg" width="900" alt="A-Level Labz, an offline Windows study studio for Mathematics, Physics, and Computer Science" />
 </p>
 
 <p align="center">
@@ -21,13 +21,13 @@
 Use the Grade Predictor to pick a weak topic, explore it in an interactive visualisation, and work through it in a timed focus block. Mark your practice to see where you lost marks, then carry the XP into your skill trees and Hero Armory.
 
 <p align="center">
-  <img src="docs/animations/study-loop.svg" width="900" alt="Study loop from Diagnose to Visualise, Focus Timer, Practice and Mark, and Rank Up" />
+  <img src="study-loop.svg" width="900" alt="Study loop from Diagnose to Visualise, Focus Timer, Practice and Mark, and Rank Up" />
 </p>
 
 ## Study Arena & Focus Timer
 
 <p align="center">
-  <img src="docs/animations/timer-studio.svg" width="900" alt="Study Arena with a 50-minute focus timer, 1.35× Quantum Core, automatic pause, offline soundscapes, STEM tools, and XP progress" />
+  <img src="timer-studio.svg" width="900" alt="Study Arena with a 50-minute focus timer, 1.35× Quantum Core, automatic pause, offline soundscapes, STEM tools, and XP progress" />
 </p>
 
 - **Bounded focus blocks.** Choose `15m`, `25m`, `30m`, `50m`, `60m`, or `90m`, set a custom block up to `120m`, or string blocks together in a playlist. Every block has a fixed end time.
