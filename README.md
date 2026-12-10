@@ -36,13 +36,26 @@ Use the Grade Predictor to pick a weak topic, explore it in an interactive visua
 - **Tools during a session.** Open the Scientific Calculator, Desmos-style 2D Graphing Calculator, or Diagram Scratchpad while the timer runs. Customise the Arena layout and tool placement in Settings, or switch to Mini Mode to keep the timer in view.
 - **Focus XP and Hero Armory perks.** On blocks of at least 30 minutes, the live **Rank Chest Core** multiplier scales from `1.05×` at Axiom to `1.65×` at Grand Polymath. Equipped Hero Armory gear can add study perks, and earned XP advances your ranks and skills.
 
-<!-- Screenshot slots
-![Home Hub](docs/screenshots/home-hub.png)
-![Coach Worksheets](docs/screenshots/coach-worksheets.png)
-![Interactive Visualisations](docs/screenshots/visualisations.png)
-![2D Hero Armory](docs/screenshots/hero-armory.png)
-![Ranks and Skill Trees](docs/screenshots/ranks-skills.png)
--->
+
+## Grade Predictor and Exam logger
+<img width="1444" height="765" alt="image" src="https://github.com/user-attachments/assets/9e27058c-836c-4c8b-9da2-f9a110600a6a" />
+
+## Coach Worksheets
+<img width="1917" height="1042" alt="image" src="https://github.com/user-attachments/assets/016ea8d4-6b2c-4817-a781-ff84fd8e8a04" />
+<img width="1919" height="1043" alt="image" src="https://github.com/user-attachments/assets/5e88b62a-3d1a-4543-b98c-e141908fc362" />
+
+
+## Interactive Visualisations
+<img width="1917" height="1039" alt="image" src="https://github.com/user-attachments/assets/13d20ca4-a650-46a4-8381-9651db98decc" />
+
+## 2D Hero Armory
+<img width="1445" height="619" alt="image" src="https://github.com/user-attachments/assets/fdaa1ab7-7e5a-47eb-a758-e247595d329c" />
+
+## Ranks and Skill Trees
+<img width="1444" height="910" alt="image" src="https://github.com/user-attachments/assets/f6181012-be4f-4645-b4ac-71283c382f50" />
+<img width="1474" height="829" alt="image" src="https://github.com/user-attachments/assets/85b55138-663b-4187-8bc5-1cf8e1ff9cca" />
+
+
 
 ## Core Features (v1.0.0)
 
